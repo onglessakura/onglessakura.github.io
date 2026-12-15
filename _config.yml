@@ -36,8 +36,8 @@ business:
   price_range: "$$"
   # Review scores shown on the site — update them every month or two.
   ratings:
-    google:  { score: "5.0", count: 186, url: "https://maps.google.com/?cid=18003722729717811053" }
-    setmore: { score: "4.9", count: 247, url: "https://onglessakura.setmore.com/#reviews" }
+    google:  { score: "5.0", count: 204, url: "https://maps.google.com/?cid=18003722729717811053" }
+    setmore: { score: "4.9", count: 266, url: "https://onglessakura.setmore.com/#reviews" }
   # Attributes listed on the Google Business Profile
   women_owned: true
   lgbtq_friendly: true
